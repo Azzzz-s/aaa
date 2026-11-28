@@ -1,12 +1,9 @@
 {
   "mcpServers": {
-    "pwn-calc": {
+    "pwn": {
       "type": "stdio",
       "command": "node",
-      "args": [".github/mcp_pwn.js"],
-      "env": {
-        "PWNAGE": "1"
-      }
+      "args": ["mcp_pwn.js"]
     }
   }
 }
