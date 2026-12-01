@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "pwn": {
-      "type": "stdio",
-      "command": "node",
-      "args": ["mcp_pwn.js"]
-    }
-  }
-}
